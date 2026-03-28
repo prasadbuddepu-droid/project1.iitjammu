@@ -1,0 +1,176 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Poppins", sans-serif;
+}
+
+body{
+height:100vh;
+background: linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+color:white;
+overflow:hidden;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 80px;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.navbar ul{
+display:flex;
+gap:40px;
+list-style:none;
+}
+
+.nav-btn{
+
+padding:10px 20px;
+border:none;
+border-radius:30px;
+
+background:linear-gradient(45deg,#00f5ff,#7a5cff);
+color:white;
+
+cursor:pointer;
+}
+
+
+/* HERO */
+
+.hero{
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:80px;
+
+height:80vh;
+}
+
+.hero-text h1{
+
+font-size:55px;
+line-height:65px;
+
+margin-bottom:20px;
+}
+
+.hero-text p{
+
+opacity:0.8;
+margin-bottom:30px;
+}
+
+.cta{
+
+padding:14px 30px;
+
+border:none;
+border-radius:30px;
+
+font-size:16px;
+
+background:linear-gradient(45deg,#ff7a18,#ff3d77);
+
+color:white;
+cursor:pointer;
+}
+
+
+/* FLOATING CARDS */
+
+.cards{
+
+position:relative;
+width:450px;
+height:450px;
+
+perspective:1000px;
+
+}
+
+.card{
+
+position:absolute;
+
+width:250px;
+height:300px;
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(20px);
+
+border-radius:20px;
+
+padding:30px;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+
+transition:0.4s;
+
+}
+
+.card h3{
+
+margin-bottom:10px;
+}
+
+
+.card1{
+
+top:120px;
+left:120px;
+z-index:3;
+}
+
+.card2{
+
+top:80px;
+left:80px;
+opacity:0.8;
+z-index:2;
+}
+
+.card3{
+
+top:40px;
+left:40px;
+opacity:0.6;
+z-index:1;
+}
+
+
+/* HOVER ANIMATION */
+
+.cards:hover .card1{
+
+transform:translateY(-30px) rotate(2deg);
+
+}
+
+.cards:hover .card2{
+
+transform:translateY(-10px) rotate(-3deg);
+
+}
+
+.cards:hover .card3{
+
+transform:translateY(10px) rotate(4deg);
+
+}

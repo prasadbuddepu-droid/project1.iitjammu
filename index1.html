@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Inbox UI</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+
+<div class="phone fade-in">
+
+    <!-- TOP BAR -->
+    <div class="top-bar glass">
+        <h2>Inbox</h2>
+        <div class="icons">
+            <span class="icon">🔔</span>
+            <span class="icon">⚙️</span>
+        </div>
+    </div>
+
+    <!-- MESSAGE LIST -->
+    <div class="list">
+
+        <div class="item slide-up">
+            <div class="text">
+                <h3>Weekly team update</h3>
+                <p>Hi team, just a quick update on our progress…</p>
+            </div>
+            <label class="checkbox">
+                <input type="checkbox">
+                <span></span>
+            </label>
+        </div>
+
+        <div class="item slide-up">
+            <div class="text">
+                <h3>Your subscription confirmation</h3>
+                <p>Thank you for subscribing to our newsletter…</p>
+            </div>
+            <label class="checkbox">
+                <input type="checkbox">
+                <span></span>
+            </label>
+        </div>
+
+        <div class="item slide-up">
+            <div class="text">
+                <h3>Invoice #1234 for April</h3>
+                <p>Your monthly invoice is now available…</p>
+            </div>
+            <label class="checkbox">
+                <input type="checkbox">
+                <span></span>
+            </label>
+        </div>
+
+        <div class="item slide-up">
+            <div class="text">
+                <h3>Security alert: New login</h3>
+                <p>We detected a new login to your account…</p>
+            </div>
+            <label class="checkbox">
+                <input type="checkbox">
+                <span></span>
+            </label>
+        </div>
+
+        <div class="item slide-up">
+            <div class="text">
+                <h3>Upcoming maintenance notice</h3>
+                <p>Please be advised that our platform…</p>
+            </div>
+            <label class="checkbox">
+                <input type="checkbox">
+                <span></span>
+            </label>
+        </div>
+
+    </div>
+</div>
+
+<!-- DELETE POPUP -->
+<div class="popup-overlay" id="popupOverlay">
+    <div class="popup-box">
+        <h3 id="deleteCount">0 items</h3>
+        <p>Are you sure you want to delete these entries? You can't undo this action.</p>
+
+        <button class="delete-btn" id="confirmDelete">Delete</button>
+        <button class="cancel-btn" id="cancelDelete">Cancel</button>
+    </div>
+</div>
+
+<!-- FLOATING DELETE BUTTON -->
+<button class="floating-delete" id="openDelete">Delete Selected</button>
+
+<script src="script1.js"></script>
+</body>
+</html>
